@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root
+{
+    /* Primary */
+
+    --Blue-100: hsl(225, 100%, 94%);
+    --Blue-700: hsl(245, 75%, 52%);
+
+    /* Neutral */
+
+    --Blue-50: hsl(225, 100%, 98%);
+    --Gray-600: hsl(224, 23%, 55%);
+    --Blue-950: hsl(223, 47%, 23%);
+
+    /* Fonts */
+
+    --body-font: "Red Hat Display", sans-serif;
+}
+body
+{
+    display: grid;
+    place-content: center;
+    min-height: 100vh;
+    text-align: center;
+    background-color: var(--Blue-100);
+    background-image: url(./images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: var(--body-font);
+}
+.card
+{
+    width: 400px;
+    background: white;
+    border-radius: 1rem;
+    box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.15);
+    padding-bottom: 20px;
+}
+.imga img
+{
+    width: 100%;
+    border-top-right-radius: 1rem;
+    border-top-left-radius: 1rem;
+}
+.card .text-content
+{
+    margin: 2.5rem;
+}
+.card .text-content h1
+{
+    color: var(--Blue-950);
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+.card .text-content p
+{
+    color: var(--Gray-600);
+    font-weight: 600;
+    line-height: 1.5;
+}
+.card .price
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--Blue-50);
+    margin: 0 25px;
+    padding: 1rem;
+    border-radius: 10px;
+}
+.card .price .annual-plan
+{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 14px;
+}
+.card .price .annual-plan .plan-info strong
+{
+    color: var(--Blue-950);
+    font-weight: 900;
+}
+.card .price .annual-plan .plan-info p
+{
+    color: var(--Gray-600);
+    font-weight: 600;
+    margin-top: 5px;
+}
+.card .price a
+{
+    color: var(--Blue-700);
+    font-weight: 700;
+    cursor: pointer;
+}
+.card .price a:hover 
+{
+    opacity: 0.7;
+}
+
+.card .btns
+{
+    display: flex;
+    flex-direction: column;
+}
+.card .btns .proceed-payment
+{
+    background: var(--Blue-700);
+    font-weight: 700;
+    margin: 2.5rem;
+    padding: 15px;
+    border-radius: 10px;
+    color: var(--Blue-100);
+    border: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.card .btns .proceed-payment:hover
+{
+    background: rgb(41, 41, 112);
+}
+.card .btns .cancel
+{
+    border: none;
+    background: white;
+    color: var(--Gray-600);
+    font-weight: 600;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
